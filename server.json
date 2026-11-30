@@ -3,7 +3,7 @@
   "name": "io.github.ClearMetricAI/clearmetric-mcp",
   "title": "ClearMetric",
   "description": "Build and run business apps with shared data, reporting, permissions and governed changes.",
-  "version": "3.1.1",
+  "version": "4.0.0",
   "repository": {
     "url": "https://github.com/ClearMetricAI/clearmetric-mcp",
     "source": "github"

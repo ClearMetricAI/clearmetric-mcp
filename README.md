@@ -130,31 +130,78 @@ an app for my team's process. Ask for missing details and show me the plan.
 
 ## Tools
 
-The service defines 18 tools. Discovery and execution follow your
+The service defines 65 tools. Discovery and execution follow your
 permissions. The [public catalog](catalog.json) includes their complete runtime
 descriptions. These tools work with the business definitions you are permitted
 to see.
 
 | Tool | Purpose | Access |
 | --- | --- | --- |
-| `submit_feedback` | Send feedback to ClearMetric | Business permissions |
-| `describe_model` | Describe the model | Business permissions |
+| `describe_model` | Read business catalog | Business permissions |
 | `search` | Search records | Business permissions |
 | `query` | Query an entity | Business permissions |
 | `get_record` | Get one record | Business permissions |
 | `measure` | Measure a metric | Business permissions |
-| `act` | Run an action | Business permissions |
 | `list_apps` | List apps | Business permissions |
-| `propose_change` | Propose a change | Business permissions |
-| `propose_app` | Propose an app | Business permissions |
+| `propose_create_record` | Propose creating a record | Business permissions |
+| `propose_update_record` | Propose updating a record | Business permissions |
+| `propose_delete_record` | Propose deleting a record | Business permissions |
+| `propose_model_composition` | Propose a business model composition | Business permissions |
+| `propose_model_fields` | Propose adding model fields | Business permissions |
+| `propose_model_metrics` | Propose adding model metrics | Business permissions |
+| `get_app_requirements` | Read an app requirements brief | Business permissions |
+| `save_app_requirements` | Save an app requirements brief | Business permissions |
+| `prepare_app_backend` | Prepare an app backend proposal | Business permissions |
+| `plan_backend_release` | Plan a backend release | Business permissions |
+| `read_backend_release_plan` | Read a backend release plan | Business permissions |
+| `propose_backend_release` | Propose adopting a backend release | Business permissions |
+| `propose_app` | Propose an app layout | Business permissions |
+| `propose_app_from_template` | Propose an app from a template | Business permissions |
+| `compare_app_template` | Compare an app with its template | Business permissions |
 | `list_proposals` | List proposals | Business permissions |
 | `get_proposal` | Get a proposal | Business permissions |
-| `propose_access` | Propose an access change | owner |
+| `propose_access` | Propose a member access change | owner |
+| `propose_role_grants` | Propose changes to business role grants | owner |
 | `invite` | Invite a person | owner |
 | `view_as` | Preview a person's permissions | owner |
 | `access_summary` | Access summary | owner |
-| `connect_source` | Connect a source | owner |
+| `get_source_setup` | Read data connection setup | owner |
+| `connect_source` | Propose connecting a data source | owner |
 | `sync_status` | Sync status | manager, owner |
+| `submit_feedback` | Send feedback to ClearMetric | Business permissions |
+| `get_analytics_catalog` | Read available analytics | Business permissions |
+| `get_analytics_report` | Read an analytics report | Business permissions |
+| `list_analytics_events` | List analytics events | Business permissions |
+| `preview_analytics_export` | Preview an analytics export | Business permissions |
+| `get_notification_catalog` | Read notification options | Business permissions |
+| `get_notification_settings` | Read notification settings | Business permissions |
+| `list_notification_inbox` | Read the notification inbox | Business permissions |
+| `list_notification_history` | Read notification history | Business permissions |
+| `list_notification_schedules` | Read notification schedules | Business permissions |
+| `save_notification_setting` | Save a notification setting | Business permissions |
+| `mark_notification_read` | Mark a notification read | Business permissions |
+| `save_notification_schedule` | Save an app notification schedule | Business permissions |
+| `remove_notification_schedule` | Remove an app notification schedule | Business permissions |
+| `get_app_development_catalog` | Get app development catalog | Business permissions |
+| `list_app_source_projects` | List app source projects | Business permissions |
+| `get_app_source` | Get app source | Business permissions |
+| `save_app_source` | Save app source | Business permissions |
+| `build_app_source` | Build app source | Business permissions |
+| `list_app_builds` | List app builds | Business permissions |
+| `list_app_diagnostics` | List app diagnostics | Business permissions |
+| `propose_app_publication` | Propose app publication | Business permissions |
+| `inspect_app_import` | Inspect app import | Business permissions |
+| `save_app_import` | Save app import | Business permissions |
+| `convert_app_source` | Convert app source | Business permissions |
+| `get_app_conversion_status` | Get app conversion status | Business permissions |
+| `resume_app_conversion` | Resume app conversion | Business permissions |
+| `get_app_update_status` | Get app update status | Business permissions |
+| `create_app_test_business` | Create app test business | Business permissions |
+| `check_app_source_update` | Check app source update | Business permissions |
+| `link_app_upstream_source` | Link app upstream source | Business permissions |
+| `prepare_app_source_update` | Prepare app source update | Business permissions |
+| `check_app_acceptance` | Check app acceptance | Business permissions |
+| `record_app_acceptance` | Record app acceptance | Business permissions |
 
 ## Connectors
 
@@ -194,20 +241,7 @@ by the console. A tool's availability does not grant access to every record.
 <details>
 <summary>Runtime instructions supplied to AI clients</summary>
 
-ClearMetric Engine. Call describe_model first to learn the entities, fields, metrics, actions and apps this person may name; every other tool takes those names. You see exactly what the signed in person sees. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Resolve business uncertainty through the shared resolution field, not invented meanings.
-Read describe_model and its permitted meanings first. Reuse supplied facts and current definitions.
-An ordinary clear read needs no interview or saved plan. If materially different interpretations remain,
-ask one concrete question. On query, measure, search, get_record or act, resolution op ask can save two to
-eight complete candidate argument sets for that same tool. Choices are client proposals, not verified
-business facts. Keep labels concise and use only permitted definitions and records. Present the returned
-server question and choice IDs. Submit resolution op answer with its id, revision and selected choice ID,
-then follow its actual result. Never claim an MCP answer proves human approval. It changes no shared
-meaning or permission. Shared definitions use the existing requirements and model proposal path.
-Use op get to resume or inspect a decision and op cancel to cancel pending work. Never repeat a write
-after an uncertain response; inspect its original proposal/outcome. A changed model or access needs fresh
-context. Missing data, missing permissions and unsupported capabilities are different from an unanswered
-business choice. Never fabricate zero or disguise an unsupported workflow as ordinary records.
-
+ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. For local app development, connect the local AI client to this server over OAuth and edit app source locally. Use get_app_development_catalog to discover permitted bindings and build options. Use sample data for localhost previews and use ClearMetric to build and run the app with connected data.
 
 </details>
 
@@ -230,7 +264,7 @@ to refresh OAuth discovery. Email sign-in codes do not replace an authenticator.
 
 ## Version and maintenance
 
-The server reports version 3.1.1. [Registry metadata](server.json)
+The server reports version 4.0.0. [Registry metadata](server.json)
 provides a remote service definition and does not establish a published Registry
 listing. Each directory has its own submission and acceptance process.
 
