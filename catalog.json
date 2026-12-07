@@ -480,13 +480,6 @@
       "description": "Read acceptance checks for an exact app build and backend contract.",
       "group": "build",
       "allowed_levels": null
-    },
-    {
-      "name": "record_app_acceptance",
-      "title": "Record app acceptance",
-      "description": "Save reviewed acceptance observations for an exact app build.",
-      "group": "build",
-      "allowed_levels": null
     }
   ],
   "connectors": [

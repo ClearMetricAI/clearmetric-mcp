@@ -25,8 +25,9 @@ https://api.clearmetric.ai/mcp
 
 Sign in, choose the business and select Allow. The connection stays bound to that
 business. Switching businesses in the console does not move the AI connection.
-Disconnect and authorize again to select another business. Owners can manage
-connected AI clients in ClearMetric's access controls.
+To switch the AI connection, reconnect through OAuth, choose the other business
+and select Change business. Owners can manage connected AI clients in
+ClearMetric's access controls.
 
 ### Claude
 
@@ -123,14 +124,14 @@ metrics or actions. Use names returned for your business rather than assuming
 sample entities exist.
 
 ```text
-Use ClearMetric to confirm my connected business and whether it is a test or
-production business. Read the model I am permitted to see, then help me plan
-an app for my team's process. Ask for missing details and show me the plan.
+Use ClearMetric's describe_model to confirm my connected business, environment
+and role. Read development_guide and show which apps I can develop and the
+next permitted step. Keep this read-only.
 ```
 
 ## Tools
 
-The service defines 65 tools. Discovery and execution follow your
+The service defines 64 tools. Discovery and execution follow your
 permissions. The [public catalog](catalog.json) includes their complete runtime
 descriptions. These tools work with the business definitions you are permitted
 to see.
@@ -201,14 +202,13 @@ to see.
 | `link_app_upstream_source` | Link app upstream source | Business permissions |
 | `prepare_app_source_update` | Prepare app source update | Business permissions |
 | `check_app_acceptance` | Check app acceptance | Business permissions |
-| `record_app_acceptance` | Record app acceptance | Business permissions |
 
 ## Connectors
 
 These implemented source types come from the shared connector registry. Actual
 availability depends on ClearMetric configuration, provider registration, your
-plan and your permissions. Owners can use `connect_source` without a connector
-to inspect current setup availability in their business.
+plan and your permissions. Owners can use `get_source_setup` to inspect
+current setup availability in their business.
 
 | Connector | Purpose | Authentication |
 | --- | --- | --- |
