@@ -215,8 +215,8 @@ current setup availability in their business.
 | GitHub (`github_oauth`) | Read application source from the GitHub repositories you select | `oauth` |
 | GitHub repository (`github`) | Read application source from one authorized GitHub repository | `secret` |
 | Apollo (`apollo`) | Look up a company by its domain | `secret` |
-| Firecrawl (`firecrawl`) | Find and read public websites in Fire Enrich | `secret` |
-| OpenAI (`openai_enrichment`) | Generate research results in Fire Enrich | `secret` |
+| Firecrawl (`firecrawl`) | Find and read public websites for enrichment | `secret` |
+| OpenAI (`openai_enrichment`) | Generate research results for enrichment | `secret` |
 | CSV file (`csv`) | A CSV file uploaded by a person | `none` |
 | Google Sheets (shared with ClearMetric) (`google_sheets`) | A Google Sheets file shared with ClearMetric's account Use `google` for new connections when this path is unavailable. | `service_account` |
 | Google Sheets (`google`) | The sheets you pick from your Google account | `oauth` |

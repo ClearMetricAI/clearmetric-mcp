@@ -513,7 +513,7 @@
     {
       "name": "firecrawl",
       "label": "Firecrawl",
-      "description": "Find and read public websites in Fire Enrich",
+      "description": "Find and read public websites for enrichment",
       "auth": "secret",
       "purpose": "enrichment",
       "imports": false,
@@ -522,7 +522,7 @@
     {
       "name": "openai_enrichment",
       "label": "OpenAI",
-      "description": "Generate research results in Fire Enrich",
+      "description": "Generate research results for enrichment",
       "auth": "secret",
       "purpose": "enrichment",
       "imports": false,
