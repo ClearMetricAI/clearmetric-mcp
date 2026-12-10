@@ -502,6 +502,15 @@
       "instead": ""
     },
     {
+      "name": "apollo",
+      "label": "Apollo",
+      "description": "Look up a company by its domain",
+      "auth": "secret",
+      "purpose": "lookup",
+      "imports": false,
+      "instead": ""
+    },
+    {
       "name": "csv",
       "label": "CSV file",
       "description": "A CSV file uploaded by a person",
