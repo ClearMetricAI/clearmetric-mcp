@@ -511,6 +511,24 @@
       "instead": ""
     },
     {
+      "name": "firecrawl",
+      "label": "Firecrawl",
+      "description": "Find and read public websites in Fire Enrich",
+      "auth": "secret",
+      "purpose": "enrichment",
+      "imports": false,
+      "instead": ""
+    },
+    {
+      "name": "openai_enrichment",
+      "label": "OpenAI",
+      "description": "Generate research results in Fire Enrich",
+      "auth": "secret",
+      "purpose": "enrichment",
+      "imports": false,
+      "instead": ""
+    },
+    {
       "name": "csv",
       "label": "CSV file",
       "description": "A CSV file uploaded by a person",
