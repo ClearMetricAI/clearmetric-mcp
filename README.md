@@ -130,9 +130,11 @@ next permitted step. Keep this read-only.
 ```
 
 For app work, ask the connected client to read `get_app_development_catalog`.
+For an app you already built, give the client access to its files or a ZIP and
+ask it to check compatibility and import it as a new app. A separate backend
+needs supported adaptation for the imported app.
 New apps appear in **Apps → Drafts**. Existing apps use **Manage → Versions** to
-preview and publish exact builds inside the same business. Import an existing
-app from local files, a ZIP, or an optional GitHub repository.
+preview and publish exact builds inside the same business. GitHub is optional.
 
 ## Tools
 
@@ -247,7 +249,7 @@ by the console. A tool's availability does not grant access to every record.
 <details>
 <summary>Runtime instructions supplied to AI clients</summary>
 
-ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. Use get_app_development_catalog for the connected business's permitted app bindings and current build, preview and publishing steps.
+Use the ClearMetric connector. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. Use get_app_development_catalog for the connected business's permitted app bindings and current build, preview and publishing steps.
 
 </details>
 
