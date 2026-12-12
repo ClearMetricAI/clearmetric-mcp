@@ -1,15 +1,15 @@
 {
   "artifacts": {
-    "README.md": "d2955e766174be9ba1862b3f8036b3194d204790f1ac9b4581e3dae287108cc3",
-    "catalog.json": "e60878d088939d59926209f31b3fe644d23dcb96bdb46bad657f401ffccf1ed0",
+    "README.md": "0335bdd5b3737ab1aba67184831bcf0ae898101a62427f8b1c376a336c626b01",
+    "catalog.json": "c71ab5bbaf48707203bc9b83d9a60e98c0018b2e88b2498b0f87812f03aee6ae",
     "clearmetric-plugin.zip": "ee0be7093b0c86840af3f26e244098721e9f56b46b50094f39a833263c688d5a",
     "server.json": "36074e34d39edfcf461af0c3f6ad315c2b6687d6e5c6120e739cadb0fd80bfec"
   },
-  "checked_at": "2026-12-10T19:55:59.244231+00:00",
-  "deployed_engine_revision": "917c904b4133832d077b711e3fbec53f65a4aef7",
+  "checked_at": "2026-12-12T13:01:57.808630+00:00",
+  "deployed_engine_revision": "ed7a047f17e20d395353e1cc9b09e0627c181963",
   "format_version": 1,
   "oauth_resource_metadata": "https://api.clearmetric.ai/.well-known/oauth-protected-resource/mcp",
-  "source_revision": "917c904b4133832d077b711e3fbec53f65a4aef7",
+  "source_revision": "ed7a047f17e20d395353e1cc9b09e0627c181963",
   "verification": {
     "client_connections": {
       "chatgpt": "not_tested",

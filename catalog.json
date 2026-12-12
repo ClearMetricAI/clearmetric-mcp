@@ -449,7 +449,7 @@
     {
       "name": "create_app_test_business",
       "title": "Create app test business",
-      "description": "Create an isolated app testing business through the owner's existing controls.",
+      "description": "Create an isolated business for backend and connector QA through the owner's existing controls.",
       "group": "build",
       "allowed_levels": null
     },
@@ -507,24 +507,6 @@
       "description": "Look up a company by its domain",
       "auth": "secret",
       "purpose": "lookup",
-      "imports": false,
-      "instead": ""
-    },
-    {
-      "name": "firecrawl",
-      "label": "Firecrawl",
-      "description": "Find and read public websites for enrichment",
-      "auth": "secret",
-      "purpose": "enrichment",
-      "imports": false,
-      "instead": ""
-    },
-    {
-      "name": "openai_enrichment",
-      "label": "OpenAI",
-      "description": "Generate research results for enrichment",
-      "auth": "secret",
-      "purpose": "enrichment",
       "imports": false,
       "instead": ""
     },
@@ -738,5 +720,5 @@
       }
     }
   ],
-  "instructions": "ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. For local app development, connect the local AI client to this server over OAuth and edit app source locally. Use get_app_development_catalog to discover permitted bindings and build options. Use sample data for localhost previews and use ClearMetric to build and run the app with connected data."
+  "instructions": "ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. Use get_app_development_catalog for the connected business's permitted app bindings and current build, preview and publishing steps."
 }

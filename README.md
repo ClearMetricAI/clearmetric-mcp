@@ -129,6 +129,11 @@ and role. Read development_guide and show which apps I can develop and the
 next permitted step. Keep this read-only.
 ```
 
+For app work, ask the connected client to read `get_app_development_catalog`.
+New apps appear in **Apps → Drafts**. Existing apps use **Manage → Versions** to
+preview and publish exact builds inside the same business. Import an existing
+app from local files, a ZIP, or an optional GitHub repository.
+
 ## Tools
 
 The service defines 64 tools. Discovery and execution follow your
@@ -215,8 +220,6 @@ current setup availability in their business.
 | GitHub (`github_oauth`) | Read application source from the GitHub repositories you select | `oauth` |
 | GitHub repository (`github`) | Read application source from one authorized GitHub repository | `secret` |
 | Apollo (`apollo`) | Look up a company by its domain | `secret` |
-| Firecrawl (`firecrawl`) | Find and read public websites for enrichment | `secret` |
-| OpenAI (`openai_enrichment`) | Generate research results for enrichment | `secret` |
 | CSV file (`csv`) | A CSV file uploaded by a person | `none` |
 | Google Sheets (shared with ClearMetric) (`google_sheets`) | A Google Sheets file shared with ClearMetric's account Use `google` for new connections when this path is unavailable. | `service_account` |
 | Google Sheets (`google`) | The sheets you pick from your Google account | `oauth` |
@@ -244,7 +247,7 @@ by the console. A tool's availability does not grant access to every record.
 <details>
 <summary>Runtime instructions supplied to AI clients</summary>
 
-ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. For local app development, connect the local AI client to this server over OAuth and edit app source locally. Use get_app_development_catalog to discover permitted bindings and build options. Use sample data for localhost previews and use ClearMetric to build and run the app with connected data.
+ClearMetric Engine. Use describe_model to read the signed-in business, role and permitted record types, fields, metrics and apps. Select the named tool for the operation the person requests. For an app that requires a plan, read and save its requirements, then use prepare_app_backend before proposing the layout. Every write uses the shared pipeline. The returned status and needs say whether it applied or requires review or confirmation. Do not request another approval or code for an applied change. Pending changes are not done; approval controls stay in the console and there is no approve tool. Identity, business and environment come from the authenticated context, never extra tool arguments. Use query for current ClearMetric records within the person's access. For external PostgreSQL or MySQL, a production business owner can connect a read-only database account in Sources and select tables to sync. MCP reads the latest successful sync of those tables. Direct SQL and writeback to the source database are outside the connector's scope. Check source freshness in describe_model. Use get_app_development_catalog for the connected business's permitted app bindings and current build, preview and publishing steps.
 
 </details>
 
