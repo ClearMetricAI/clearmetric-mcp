@@ -145,14 +145,14 @@
     {
       "name": "propose_app",
       "title": "Propose an app layout",
-      "description": "Submit a new or updated ClearMetric app using permitted business data, including connected sources. The result reports whether it applied or needs review and gives the ClearMetric proposal link.",
+      "description": "Submit a new or updated ClearMetric app using permitted business data, including connected sources. To install a listed template as the connected owner, send only name as starter:<catalog key>. To update an installed listed template, send only name as starter-update:<catalog key>. An owner can archive or restore existing apps with name set to archive:<app name> or restore:<app name>. Use comma-separated app names to make one change. Archiving removes active links and preserves records. The result reports whether it applied or needs review and gives the ClearMetric proposal link.",
       "group": "build",
       "allowed_levels": null
     },
     {
       "name": "propose_app_from_template",
       "title": "Propose an app from a template",
-      "description": "Create a private copy of an available ClearMetric app template within the signed-in person's record access.",
+      "description": "Copy a business template within the signed-in person's access, or install a listed catalog template as the connected business owner by sending only from_template as starter:<catalog key>.",
       "group": "build",
       "allowed_levels": null
     },
@@ -255,6 +255,13 @@
       "title": "Send feedback to ClearMetric",
       "description": "Send a feature request, bug report or general feedback to the ClearMetric team. Use only when the person explicitly asks to submit feedback. This does not change their business or app. Preserve their request in words and return the receipt.",
       "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "start_app_import",
+      "title": "Bring an existing app into ClearMetric",
+      "description": "Queue a private draft from the local project the AI client can read. Supply an unused app name, a stable request key and the source files or base64 ZIP. Exclude credentials, environment files, dependencies and build output. Set source.root for a workspace with multiple apps. ClearMetric checks the source, converts supported behavior and builds in the background. Optional reuse selects permitted bindings from get_app_development_catalog. Share the returned status_link and use get_app_conversion_status on request. Publication follows independent QA and business review.",
+      "group": "build",
       "allowed_levels": null
     },
     {
@@ -511,6 +518,24 @@
       "instead": ""
     },
     {
+      "name": "microsoft_mail",
+      "label": "Microsoft 365 mailbox",
+      "description": "Send business email from an authorized Outlook mailbox",
+      "auth": "oauth",
+      "purpose": "mail",
+      "imports": false,
+      "instead": ""
+    },
+    {
+      "name": "mastodon",
+      "label": "Mastodon",
+      "description": "Connect a Mastodon account for social drafts and scheduled posts",
+      "auth": "oauth",
+      "purpose": "publishing",
+      "imports": false,
+      "instead": ""
+    },
+    {
       "name": "csv",
       "label": "CSV file",
       "description": "A CSV file uploaded by a person",
@@ -603,7 +628,7 @@
     {
       "name": "microsoft",
       "label": "Microsoft 365",
-      "description": "Excel tables and SharePoint lists",
+      "description": "Named Excel tables from OneDrive or lists from SharePoint",
       "auth": "oauth",
       "purpose": "data",
       "imports": false,

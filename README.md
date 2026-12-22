@@ -124,21 +124,39 @@ metrics or actions. Use names returned for your business rather than assuming
 sample entities exist.
 
 ```text
-Use ClearMetric's describe_model to confirm my connected business, environment
-and role. Read development_guide and show which apps I can develop and the
+Use ClearMetric's describe_model to confirm my connected business and role.
+Read development_guide and show which apps I can develop and the
 next permitted step. Keep this read-only.
 ```
 
 For app work, ask the connected client to read `get_app_development_catalog`.
-For an app you already built, give the client access to its files or a ZIP and
-ask it to check compatibility and import it as a new app. A separate backend
-needs supported adaptation for the imported app.
+To bring in an existing app, open the project in Claude Code, Codex or another
+client with file access. Ask the client to package the source and assets and
+call `start_app_import`. Copy the prompt in **Apps → New app → Bring in an app**.
+ClearMetric returns a job link while the worker prepares the draft. A separate
+backend needs supported adaptation. Independent QA runs both versions before
+the reviewed build can be published.
+
+A client that can run local commands can use the helper included in the
+[portable plugin package](clearmetric-plugin.zip). It uses the same MCP server
+and browser OAuth. The archive travels directly from the local process.
+
+```sh
+uv run --script /path/to/clearmetric/import_workspace.py ./my-app --name my_app --business my_business
+```
+
+Use the exact business slug from `describe_model.tenant`. The helper returns
+the progress link and prints the request key. If the response is interrupted,
+read `get_app_conversion_status` using that key before trying again.
 New apps appear in **Apps → Drafts**. Existing apps use **Manage → Versions** to
-preview and publish exact builds inside the same business. GitHub is optional.
+preview and publish exact builds inside the same business.
+Ask for the **Preview draft** or **Open published app** link in chat. The
+connector reads the link from ClearMetric. It opens the connected business and
+checks your access.
 
 ## Tools
 
-The service defines 64 tools. Discovery and execution follow your
+The service defines 65 tools. Discovery and execution follow your
 permissions. The [public catalog](catalog.json) includes their complete runtime
 descriptions. These tools work with the business definitions you are permitted
 to see.
@@ -177,6 +195,7 @@ to see.
 | `connect_source` | Propose connecting a data source | owner |
 | `sync_status` | Sync status | manager, owner |
 | `submit_feedback` | Send feedback to ClearMetric | Business permissions |
+| `start_app_import` | Bring an existing app into ClearMetric | Business permissions |
 | `get_analytics_catalog` | Read available analytics | Business permissions |
 | `get_analytics_report` | Read an analytics report | Business permissions |
 | `list_analytics_events` | List analytics events | Business permissions |
@@ -222,6 +241,8 @@ current setup availability in their business.
 | GitHub (`github_oauth`) | Read application source from the GitHub repositories you select | `oauth` |
 | GitHub repository (`github`) | Read application source from one authorized GitHub repository | `secret` |
 | Apollo (`apollo`) | Look up a company by its domain | `secret` |
+| Microsoft 365 mailbox (`microsoft_mail`) | Send business email from an authorized Outlook mailbox | `oauth` |
+| Mastodon (`mastodon`) | Connect a Mastodon account for social drafts and scheduled posts | `oauth` |
 | CSV file (`csv`) | A CSV file uploaded by a person | `none` |
 | Google Sheets (shared with ClearMetric) (`google_sheets`) | A Google Sheets file shared with ClearMetric's account Use `google` for new connections when this path is unavailable. | `service_account` |
 | Google Sheets (`google`) | The sheets you pick from your Google account | `oauth` |
@@ -232,7 +253,7 @@ current setup availability in their business.
 | Stripe (`stripe`) | Customers, invoices, payments and payouts | `secret` |
 | Salesforce (`salesforce`) | Accounts, contacts, leads and opportunities | `oauth` |
 | Shopify (`shopify`) | Orders, customers and products | `client_credentials` |
-| Microsoft 365 (`microsoft`) | Excel tables and SharePoint lists | `oauth` |
+| Microsoft 365 (`microsoft`) | Named Excel tables from OneDrive or lists from SharePoint | `oauth` |
 | Google Drive (`google_drive`) | Google Drive: the files in a folder shared with ClearMetric's account Requires ClearMetric platform configuration. | `service_account` |
 
 Source connections import or read external records and application source as
@@ -267,6 +288,8 @@ your permissions. If a change is pending, open its returned ClearMetric review
 link. A request for review does not mean the change has applied.
 
 Reconnect when account verification expires and follow the authenticator prompt.
+If the app import tool is missing, refresh the tool list or reconnect directly
+to the ClearMetric MCP endpoint.
 If the client keeps an old login configuration, remove and re-add the connection
 to refresh OAuth discovery. Email sign-in codes do not replace an authenticator.
 

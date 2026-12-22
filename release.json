@@ -1,15 +1,15 @@
 {
   "artifacts": {
-    "README.md": "81aae67f928bcbc49e920db8c73f308b7df4122c2fb58e1de8a37e64e9e911eb",
-    "catalog.json": "49849b5d83cb567f5e416dbcc075f15181c057c2e43bb16a89593e4e4fb14cea",
-    "clearmetric-plugin.zip": "ee0be7093b0c86840af3f26e244098721e9f56b46b50094f39a833263c688d5a",
+    "README.md": "1b007a3f7b164a7fb755e4c281a45b6d70c8a8705580929618c1d685f6286fce",
+    "catalog.json": "274d70b24f1d3de075873e2f78804580c3e19495d0de1339bbca02f88a038b4e",
+    "clearmetric-plugin.zip": "308584a6ffaca5c09e4d17be571baa1958b1b29ef58377b017dc53ef1778e193",
     "server.json": "36074e34d39edfcf461af0c3f6ad315c2b6687d6e5c6120e739cadb0fd80bfec"
   },
-  "checked_at": "2026-12-12T16:14:10.794393+00:00",
-  "deployed_engine_revision": "e1040dcf1c481d587d45f65c02a6a6ea790adf04",
+  "checked_at": "2026-12-22T15:55:49.021718+00:00",
+  "deployed_engine_revision": "23abddfa57f3fda8dfe35fa5a4ca8847481a773c",
   "format_version": 1,
   "oauth_resource_metadata": "https://api.clearmetric.ai/.well-known/oauth-protected-resource/mcp",
-  "source_revision": "e1040dcf1c481d587d45f65c02a6a6ea790adf04",
+  "source_revision": "23abddfa57f3fda8dfe35fa5a4ca8847481a773c",
   "verification": {
     "client_connections": {
       "chatgpt": "not_tested",
