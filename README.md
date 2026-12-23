@@ -156,7 +156,7 @@ checks your access.
 
 ## Tools
 
-The service defines 65 tools. Discovery and execution follow your
+The service defines 128 tools. Discovery and execution follow your
 permissions. The [public catalog](catalog.json) includes their complete runtime
 descriptions. These tools work with the business definitions you are permitted
 to see.
@@ -228,6 +228,69 @@ to see.
 | `link_app_upstream_source` | Link app upstream source | Business permissions |
 | `prepare_app_source_update` | Prepare app source update | Business permissions |
 | `check_app_acceptance` | Check app acceptance | Business permissions |
+| `close_company_request` | Close a company request | Business permissions |
+| `assign_project_task` | Assign a project task | Business permissions |
+| `create_request_company` | Add a company | Business permissions |
+| `submit_company_request` | Submit a request | Business permissions |
+| `edit_company_request` | Edit the request | Business permissions |
+| `reopen_company_request` | Reopen the request | Business permissions |
+| `create_project` | Create project from task plan | Business permissions |
+| `create_blank_project` | Create blank project | Business permissions |
+| `edit_project` | Edit project | Business permissions |
+| `create_project_task` | Add task | Business permissions |
+| `edit_project_task` | Edit task | Business permissions |
+| `start_project_task` | Start work | Business permissions |
+| `submit_project_work` | Submit for review | Business permissions |
+| `return_project_work` | Return with feedback | Business permissions |
+| `approve_project_work` | Approve work | Business permissions |
+| `create_crm_company` | Add a company | Business permissions |
+| `create_crm_contact` | Add contact | Business permissions |
+| `edit_crm_contact` | Edit contact | Business permissions |
+| `create_crm_deal` | Create detailed deal | Business permissions |
+| `edit_crm_deal` | Update deal details | Business permissions |
+| `assign_crm_deal` | Change owner | Business permissions |
+| `qualify_crm_deal` | Qualify deal | Business permissions |
+| `move_crm_deal_to_proposal` | Move to proposal | Business permissions |
+| `mark_crm_deal_won` | Mark won | Business permissions |
+| `mark_crm_deal_lost` | Mark lost | Business permissions |
+| `schedule_crm_follow_up` | Schedule follow-up | Business permissions |
+| `edit_crm_follow_up` | Edit follow-up | Business permissions |
+| `complete_crm_follow_up` | Complete follow-up | Business permissions |
+| `create_content_launch` | Create launch | Business permissions |
+| `create_content_draft` | Create draft | Business permissions |
+| `edit_content_draft` | Edit content draft | Business permissions |
+| `submit_content_for_review` | Submit content for review | Business permissions |
+| `return_content_for_changes` | Return for changes | Business permissions |
+| `approve_content` | Approve content | Business permissions |
+| `schedule_content` | Schedule content | Business permissions |
+| `reschedule_content` | Reschedule | Business permissions |
+| `unschedule_content` | Remove from schedule | Business permissions |
+| `record_content_publication` | Record publication | Business permissions |
+| `create_outreach_initiative` | New initiative | Business permissions |
+| `record_outreach_research` | Record evidence | Business permissions |
+| `create_outreach_sequence` | New sequence | Business permissions |
+| `save_outreach_sequence` | Save sequence steps | Business permissions |
+| `apply_outreach_plan` | Apply outreach plan | Business permissions |
+| `pause_outreach` | Pause outreach | Business permissions |
+| `resume_outreach` | Resume outreach | Business permissions |
+| `prepare_outreach_draft` | Prepare draft | Business permissions |
+| `edit_outreach_draft` | Edit draft | Business permissions |
+| `approve_outreach_draft` | Approve draft | Business permissions |
+| `log_outreach_send` | Log outreach already sent | Business permissions |
+| `log_outreach_outcome` | Log outcome | Business permissions |
+| `opt_out_outreach` | Opt out | Business permissions |
+| `create_wiki_collection` | Add collection | Business permissions |
+| `create_wiki_article` | New article | Business permissions |
+| `start_wiki_revision` | Start revision | Business permissions |
+| `edit_wiki_revision` | Edit article draft | Business permissions |
+| `submit_wiki_revision` | Submit article for review | Business permissions |
+| `return_wiki_revision` | Return to draft | Business permissions |
+| `publish_wiki_revision` | Publish revision | Business permissions |
+| `claim_support_ticket` | Assign to me | Business permissions |
+| `assign_support_ticket` | Assign ticket | Business permissions |
+| `add_support_note` | Add private note | Business permissions |
+| `resolve_support_ticket` | Resolve | Business permissions |
+| `reopen_support_ticket` | Reopen | Business permissions |
 
 ## Connectors
 

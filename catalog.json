@@ -487,6 +487,447 @@
       "description": "Read acceptance checks for an exact app build and backend contract.",
       "group": "build",
       "allowed_levels": null
+    },
+    {
+      "name": "close_company_request",
+      "title": "Close a company request",
+      "description": "Close an open request in Operations Database and record who closed it. Use the current record version.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "assign_project_task",
+      "title": "Assign a project task",
+      "description": "Assign or clear the contributor on a task in Project Management. Use the current record version.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_request_company",
+      "title": "Add a company",
+      "description": "Add a company in Operations Database. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "submit_company_request",
+      "title": "Submit a request",
+      "description": "Submit a request in Operations Database. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_company_request",
+      "title": "Edit the request",
+      "description": "Edit the request in Operations Database. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "reopen_company_request",
+      "title": "Reopen the request",
+      "description": "Reopen the request in Operations Database. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_project",
+      "title": "Create project from task plan",
+      "description": "Create project from task plan in Project Management. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_blank_project",
+      "title": "Create blank project",
+      "description": "Create blank project in Project Management. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_project",
+      "title": "Edit project",
+      "description": "Edit project in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_project_task",
+      "title": "Add task",
+      "description": "Add task in Project Management. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_project_task",
+      "title": "Edit task",
+      "description": "Edit task in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "start_project_task",
+      "title": "Start work",
+      "description": "Start work in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "submit_project_work",
+      "title": "Submit for review",
+      "description": "Submit for review in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "return_project_work",
+      "title": "Return with feedback",
+      "description": "Return with feedback in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "approve_project_work",
+      "title": "Approve work",
+      "description": "Approve work in Project Management. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_crm_company",
+      "title": "Add a company",
+      "description": "Add a company in Sales CRM. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_crm_contact",
+      "title": "Add contact",
+      "description": "Add contact in Sales CRM. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_crm_contact",
+      "title": "Edit contact",
+      "description": "Edit contact in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_crm_deal",
+      "title": "Create detailed deal",
+      "description": "Create detailed deal in Sales CRM. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_crm_deal",
+      "title": "Update deal details",
+      "description": "Update deal details in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "assign_crm_deal",
+      "title": "Change owner",
+      "description": "Change owner in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "qualify_crm_deal",
+      "title": "Qualify deal",
+      "description": "Qualify deal in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "move_crm_deal_to_proposal",
+      "title": "Move to proposal",
+      "description": "Move to proposal in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "mark_crm_deal_won",
+      "title": "Mark won",
+      "description": "Mark won in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "mark_crm_deal_lost",
+      "title": "Mark lost",
+      "description": "Mark lost in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "schedule_crm_follow_up",
+      "title": "Schedule follow-up",
+      "description": "Schedule follow-up in Sales CRM. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_crm_follow_up",
+      "title": "Edit follow-up",
+      "description": "Edit follow-up in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "complete_crm_follow_up",
+      "title": "Complete follow-up",
+      "description": "Complete follow-up in Sales CRM. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_content_launch",
+      "title": "Create launch",
+      "description": "Create launch in Content Calendar. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_content_draft",
+      "title": "Create draft",
+      "description": "Create draft in Content Calendar. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_content_draft",
+      "title": "Edit content draft",
+      "description": "Edit content draft in Content Calendar. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "submit_content_for_review",
+      "title": "Submit content for review",
+      "description": "Submit content for review in Content Calendar. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "return_content_for_changes",
+      "title": "Return for changes",
+      "description": "Return for changes in Content Calendar. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "approve_content",
+      "title": "Approve content",
+      "description": "Approve content in Content Calendar. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "schedule_content",
+      "title": "Schedule content",
+      "description": "Schedule content in Content Calendar. Use the current record version. An approved automatic publishing target queues delivery to its connected social account. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "reschedule_content",
+      "title": "Reschedule",
+      "description": "Reschedule in Content Calendar. Use the current record version. An approved automatic publishing target moves its queued social delivery to the new time. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "unschedule_content",
+      "title": "Remove from schedule",
+      "description": "Remove from schedule in Content Calendar. Use the current record version. Removes a queued automatic social delivery when one exists. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "record_content_publication",
+      "title": "Record publication",
+      "description": "Record publication in Content Calendar. Use the current record version. Reconciles or cancels an existing delivery for the connected social account. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_outreach_initiative",
+      "title": "New initiative",
+      "description": "New initiative in Sales Intelligence. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "record_outreach_research",
+      "title": "Record evidence",
+      "description": "Record evidence in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_outreach_sequence",
+      "title": "New sequence",
+      "description": "New sequence in Sales Intelligence. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "save_outreach_sequence",
+      "title": "Save sequence steps",
+      "description": "Save sequence steps in Sales Intelligence. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "apply_outreach_plan",
+      "title": "Apply outreach plan",
+      "description": "Apply outreach plan in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "pause_outreach",
+      "title": "Pause outreach",
+      "description": "Pause outreach in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "resume_outreach",
+      "title": "Resume outreach",
+      "description": "Resume outreach in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "prepare_outreach_draft",
+      "title": "Prepare draft",
+      "description": "Prepare draft in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_outreach_draft",
+      "title": "Edit draft",
+      "description": "Edit draft in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "approve_outreach_draft",
+      "title": "Approve draft",
+      "description": "Approve draft in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "log_outreach_send",
+      "title": "Log outreach already sent",
+      "description": "Log outreach already sent in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "log_outreach_outcome",
+      "title": "Log outcome",
+      "description": "Log outcome in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "opt_out_outreach",
+      "title": "Opt out",
+      "description": "Opt out in Sales Intelligence. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_wiki_collection",
+      "title": "Add collection",
+      "description": "Add collection in Team Wiki. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "create_wiki_article",
+      "title": "New article",
+      "description": "New article in Team Wiki. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "start_wiki_revision",
+      "title": "Start revision",
+      "description": "Start revision in Team Wiki. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "edit_wiki_revision",
+      "title": "Edit article draft",
+      "description": "Edit article draft in Team Wiki. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "submit_wiki_revision",
+      "title": "Submit article for review",
+      "description": "Submit article for review in Team Wiki. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "return_wiki_revision",
+      "title": "Return to draft",
+      "description": "Return to draft in Team Wiki. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "publish_wiki_revision",
+      "title": "Publish revision",
+      "description": "Publish revision in Team Wiki. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "claim_support_ticket",
+      "title": "Assign to me",
+      "description": "Assign to me in Customer Support. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "assign_support_ticket",
+      "title": "Assign ticket",
+      "description": "Assign ticket in Customer Support. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "add_support_note",
+      "title": "Add private note",
+      "description": "Add private note in Customer Support. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "resolve_support_ticket",
+      "title": "Resolve",
+      "description": "Resolve in Customer Support. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
+    },
+    {
+      "name": "reopen_support_ticket",
+      "title": "Reopen",
+      "description": "Reopen in Customer Support. Use the current record version. Follow any review requirements in the receipt.",
+      "group": "use",
+      "allowed_levels": null
     }
   ],
   "connectors": [
