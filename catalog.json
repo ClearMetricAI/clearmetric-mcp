@@ -19,7 +19,7 @@
     {
       "name": "describe_model",
       "title": "Read business catalog",
-      "description": "Read metadata for the signed-in business, including the current role, visible record types, fields, metrics, apps and source freshness. Optional inputs select permitted model definitions, curated backend releases or a page of the catalog.",
+      "description": "Read metadata for the signed-in business, including the current role, visible record types, fields, metrics, apps and source freshness. Optional inputs select permitted model definitions, curated backend releases, published dataset lineage or a page of the catalog.",
       "group": "use",
       "allowed_levels": null
     },
